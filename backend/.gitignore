@@ -1,0 +1,37 @@
+# ==========================================
+# EduBridge Backend — .gitignore
+# ==========================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Trained ML Models (large binary files)
+apps/recommendations/trained_model/
+
+# Static files collected
+staticfiles/
+static_root/
+
+# Environment
+.env
+.env.local
